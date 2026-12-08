@@ -37,16 +37,15 @@ word in six tries, then learn what it means and where it comes from. The same
 puzzle for everyone each day, in seven languages. Live on the App Store, Google
 Play coming soon.
 
-**Iftar Rush** (in development): top-down 3D cooking game against the Maghrib
+**[Iftar Rush](https://www.hakimgames.com/)** (in development): top-down 3D cooking game against the Maghrib
 clock, in the vein of Overcooked, set in a wooden toy kitchen.
 
-**Islamic Village** (in development): 2D tile-based cozy village and farming
+**[Islamic Village](https://www.hakimgames.com/)** (in development): 2D tile-based cozy village and farming
 sim, the studio's flagship. Farming, crafting, NPCs with schedules, and Ramadan
 and Eid as a full seasonal system.
 
-**Tamam!** (in development): web party pack for families. One host screen (TV
-or laptop), phones as controllers, a four-letter room code to join. Plain
-HTML/JS with a Cloudflare Worker and one Durable Object per room.
+**[Tamam!](https://tamam.hakimgames.com)**: web party pack for families. One host screen (TV
+or laptop), phones as controllers, a four-letter room code to join.
 
 **[Tessera](https://github.com/omrkocar/Tessera)**: the pixel-art pipeline
 behind Islamic Village. Palette checks, previews, sprite-sheet packing and
