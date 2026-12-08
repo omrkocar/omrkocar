@@ -18,9 +18,9 @@ the shipped titles, which are closed-source: *Baldur's Gate 3*, *Worship*,
 
 ### Islamic games
 
-My own studio work in Unity: party and cozy games where the Islamic theme is
-part of the play, not a skin. English, Arabic (full RTL) and Turkish, no ads.
-· [Studio site](https://www.hakimgames.com/)
+My own studio work in Unity: party, puzzle and cozy games where the Islamic
+theme is part of the play, not a skin. English, Arabic (full RTL) and Turkish,
+no ads. · [Studio site](https://www.hakimgames.com/)
 
 **[Islamic Charades](https://www.hakimgames.com/charades/)**:
 Heads Up-style forehead game for one phone. Describe, ask yes/no questions, or
@@ -31,12 +31,26 @@ database that feeds every word-based game.
 **[Islamic Tabu](https://www.hakimgames.com/tabu/)**: the Taboo-style word game the Charades core grew out of:
 decks, rounds, timers and in-app purchases.
 
+**[Wordeen](https://www.hakimgames.com/wordeen/)**: two daily word games in one
+app. Connect: find four hidden groups among sixteen words. Guess: find the
+word in six tries, then learn what it means and where it comes from. The same
+puzzle for everyone each day, in seven languages. Live on the App Store, Google
+Play coming soon.
+
+**Iftar Rush** (in development): top-down 3D cooking game against the Maghrib
+clock, in the vein of Overcooked, set in a wooden toy kitchen.
+
 **Islamic Village** (in development): 2D tile-based cozy village and farming
 sim, the studio's flagship. Farming, crafting, NPCs with schedules, and Ramadan
 and Eid as a full seasonal system.
 
+**Tamam!** (in development): web party pack for families. One host screen (TV
+or laptop), phones as controllers, a four-letter room code to join. Plain
+HTML/JS with a Cloudflare Worker and one Durable Object per room.
+
 **[Tessera](https://github.com/omrkocar/Tessera)**: the pixel-art pipeline
-behind it. Palette checks, previews, sprite-sheet packing and engine export.
+behind Islamic Village. Palette checks, previews, sprite-sheet packing and
+engine export.
 
 ### Mecmua
 
@@ -61,12 +75,12 @@ progression systems, and a custom save/load framework.
 Windows. Whisper large-v3 runs on the local GPU; no API key, no account, no
 audio leaving the machine.
 
-**[WarehouseAPI](https://github.com/omrkocar/WarehouseAPI)**: ASP.NET Core
-inventory and order API with EF Core and xUnit integration tests, plus a
+Older backend work: [WarehouseAPI](https://github.com/omrkocar/WarehouseAPI)
+(ASP.NET Core inventory API) and its
 [React client](https://github.com/omrkocar/WarehouseAPI-Frontend).
 
 ### Tech
 
-C# · C++ · Unity · Unreal · .NET · Python
+C# · C++ · Unity · Unreal · TypeScript · Python
 
 [LinkedIn](https://www.linkedin.com/in/omrkocar/)
