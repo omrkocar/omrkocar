@@ -92,4 +92,4 @@ audio leaving the machine.
 
 ### Tech
 
-<img src="assets/tech.png" alt="C#, C++, Unity, Unreal, Python">
+<img src="assets/tech.png" width="340" alt="C#, C++, Unity, Unreal, Python">
