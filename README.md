@@ -48,7 +48,7 @@ Two daily word games, Connect and Guess, in seven languages. Live on the App Sto
 </tr>
 <tr>
 <td><a href="https://www.hakimgames.com/"><img src="https://www.hakimgames.com/iftar-rush/icon.png" width="72" alt="Iftar Rush"></a></td>
-<td><a href="https://www.hakimgames.com/"><img src="https://www.hakimgames.com/village/icon.png" width="72" alt="Islamic Village"></a></td>
+<td><a href="https://www.hakimgames.com/"><img src="https://www.hakimgames.com/village/icon.png" width="72" alt="Deenfield"></a></td>
 <td><a href="https://tamam.hakimgames.com"><img src="https://www.hakimgames.com/tamam/icon.png" width="72" alt="Tamam!"></a></td>
 </tr>
 <tr>
@@ -57,7 +57,7 @@ Two daily word games, Connect and Guess, in seven languages. Live on the App Sto
 Top-down 3D cooking game against the Maghrib clock.
 </td>
 <td valign="top">
-<a href="https://www.hakimgames.com/"><b>Islamic Village</b></a> <sub>in development</sub><br>
+<a href="https://www.hakimgames.com/"><b>Deenfield</b></a> <sub>in development</sub><br>
 2D cozy village and farming sim, with Ramadan and Eid as a full seasonal system.
 </td>
 <td valign="top">
@@ -69,7 +69,7 @@ Web party pack for families: one host screen, phones as controllers.
 
 Deck content for the word games comes from one shared word database.
 [Tessera](https://github.com/omrkocar/Tessera) is the pixel-art pipeline behind
-Islamic Village: palette checks, previews, sprite-sheet packing and engine export.
+Deenfield: palette checks, previews, sprite-sheet packing and engine export.
 
 #### Mecmua
 
